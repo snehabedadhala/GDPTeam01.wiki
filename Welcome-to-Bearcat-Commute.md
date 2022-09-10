@@ -7,6 +7,7 @@ Prototype of UI/UX Design:
 
 [Project Workflow](https://github.com/snehabedadhala/GDPTeam01/files/9536294/Project.Workflow.pdf)
 
+
 Prototype of Database Schema
 
 ![ERDiagram](https://user-images.githubusercontent.com/98125585/189374933-a0e043fc-af23-4bba-8636-6fbfc6da8b43.jpeg)
