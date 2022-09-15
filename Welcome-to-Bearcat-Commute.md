@@ -1,20 +1,21 @@
-08/24/2022
+### 08/24/2022 <br>
+
 All the team members have participated in zoom meeting with professor. We have shared couple of ideas like find your space (parking lot tracker app) and about the dining app for the northwest Missouri state university.
 We have explained the technologies used in the project like CSS, HTML, JavaScript. Our ideas are looking for like minimum viable products. Professor has suggested some deep insights to make the projects real time by helping with idea of shoot with camera in parking slot for find your space app and to get a dynamic menu data from the Dining app.
 Conclusion: As per the professor feedback we are looking forward to check with concern departments to get the data to make the project real time. Apart from this, we informed professor, we will look for more feasible ideas.
 
-08/26
+### 08/26/2022 <br>
 Informed professor about the challenges with UPD approval.
 Proposed a new idea called “Bearcat Commute”. The goal of this project Goal is to develop a web application where riders and driver’s profile will have logins. If selected as rider, request Ride UI is displayed Input form is provider to collect the from and to address of rider and time of the ride. Rider can submit a request. If selected as driver, driver can enter the details of his route and request for any available riders in the same route, driver submits the request. Algorithm runs every day in the evening from 7 to 9 PM to match drivers and riders. Sends notification with the ride details including timings. Driver and Rider meet the next morning at pick up spot and drives to work/school.
 Explain how our app overcoming the tap ride cons. Explained app is specific to university. Professor has given approval for web application and IOS.
 
 
-08/31/2022
+### 08/31/2022<br>
 Presented prototype of our web application “Bearcat Commute”. Explained all the components of the application which has login page where riders and driver’s profile will have logins. If selected as rider, request ride UI is displayed. List of available rides are displayed. Rider can select the appropriate one. Rider can submit a request by clicking 'Request Ride' button.
 If selected as driver, Driver can enter the details of his route and submit the ride offer. Driver will receive an alert when rider submits a request. Driver can either accept or reject the request. If driver accepts/rejects the request, alert is sent out to rider. 
 Professor suggested to prepare ER diagrams and database schema for the application.
 
-09/7/2022
+### 09/7/2022<br>
 In meeting, we explained the data base schema with all entities, professor asked to come up with relationships between the entities and prototype. Also guided us to maintain the project stack in the Microsoft Visio and instructed to get the licensed software from the concerned department. Also, we proposed that we are aiming to research on integrating the google maps with web application
 We replied that will come up with relationship in the database schema, ensure that we will work on API’s and libraries that support the google maps with web application. Also, we had a meeting with the Personnel in the IT department regarding the Microsoft Visio. They said that they will get back to us. Looking forward for their response.
 
