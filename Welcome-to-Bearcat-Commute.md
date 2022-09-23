@@ -1,3 +1,61 @@
+# Table Of Contents
+**1. Introduction** <br>
+
+**2. Project Scope** <br>
+
+**3. Project Objective** <br>
+
+**4. Project Structure and Flow**<br>
+* Phase I<br>
+* Phase II<br>
+
+**5. Project Deliverables**<br>
+* Task 1: Design Architecture<br>
+* Task 2: Stakeholder Input<br>
+* Task 3: Interface Implementation<br>
+* Task 4: Interface Testing<br>
+* Task 5: Final project Delivery<br>
+
+**6. Conclusion**
+
+***
+
+**1. Introduction**
+
+Bearcat Commute is a web application where students sponsor or request a ride through the app. Both driver and rider register to the application. Once they login, they will select their roles and update all their details to start the ride. If selected as rider, Request Ride UI is displayed
+List of available rides are displayed. Rider can select the appropriate one. Rider can submit a request by clicking 'Request Ride' button.
+If selected as driver, Driver can enter the details of his route and submit the ride offer. Driver will receive an alert when rider submits a request.
+Driver can either accept or reject the request. If driver accepts the request, alert is sent out to rider. If driver rejects the request, alert is sent out to rider. Driver and Rider meets the next morning at pick up spot and drives to work/school.
+
+***
+**2. Project Scope**<br>
+The scope of the project is works specific for the university town premises to help the students to have planned and safe commute. 
+
+***
+**3. Project Objective**<br>
+The objective of the project is to present a web based application which provides a communication platform between driver and rider. Car driver will be able to post a notice announcing that (s)he has been traveling between some particular locations to search a travel-mate which would help the passengers to get ride in hard time.
+
+***
+
+**4. Project Structure and Flow**<br>
+* Phase I<br>
+[Project Workflow](https://github.com/snehabedadhala/GDPTeam01/files/9536294/Project.Workflow.pdf)
+
+* Phase I<br>
+[Project Workflow.pdf](https://github.com/snehabedadhala/GDPTeam01/files/9630226/Project.Workflow.2.pdf)
+
+***
+**5. Project Deliverables**<br>
+### Task 1: Design Architecture<br>
+Prototype of Database Schema
+![ERDiagram](https://user-images.githubusercontent.com/98125585/189374933-a0e043fc-af23-4bba-8636-6fbfc6da8b43.jpeg)
+
+Prototype of UI/UX Design:<br>
+[Project Workflow](https://github.com/snehabedadhala/GDPTeam01/files/9536294/Project.Workflow.pdf)
+
+***
+### Task 2: Stakeholder Input<br>
+
 ### 08/24/2022 <br>
 
 All the team members have participated in zoom meeting with professor. We have shared couple of ideas like find your space (parking lot tracker app) and about the dining app for the northwest Missouri state university.
@@ -19,20 +77,31 @@ Professor suggested to prepare ER diagrams and database schema for the applicati
 In meeting, we explained the data base schema with all entities, professor asked to come up with relationships between the entities and prototype. Also guided us to maintain the project stack in the Microsoft Visio and instructed to get the licensed software from the concerned department. Also, we proposed that we are aiming to research on integrating the google maps with web application
 We replied that will come up with relationship in the database schema, ensure that we will work on API’s and libraries that support the google maps with web application. Also, we had a meeting with the Personnel in the IT department regarding the Microsoft Visio. They said that they will get back to us. Looking forward for their response.
 
+### 09/16/2022<br>
 
-Bearcat Commute is a web application where students sponsor or request a ride through the app. Both driver and rider register to the application. Once they login, they will select their roles and update all their details to start the ride. If selected as rider, Request Ride UI is displayed
-List of available rides are displayed. Rider can select the appropriate one. Rider can submit a request by clicking 'Request Ride' button.
-If selected as driver, Driver can enter the details of his route and submit the ride offer. Driver will receive an alert when rider submits a request.
-Driver can either accept or reject the request. If driver accepts the request, alert is sent out to rider. If driver rejects the request, alert is sent out to rider. Driver and Rider meets the next morning at pick up spot and drives to work/school.
+Professor asked about the updates in the ER schema. And we completed the Data Schema with relationships. Presented our login page which we developed using html, CSS and java script. Professor insisted us to make the UI page functional. He informed to us to develop a connection between driver and rider pages. Presented our GitHub repositories with README, project, and updated wiki in it. Professor asked few modifications in them and we updated accordingly. Asked us to name the google maps reference links with proper name.
+Action items: 
+1.	Login page functionality.
+2.	Connection between rider and driver pages i.e., communication between driver and rider.
+3.	Update the wiki page.
 
-Prototype of UI/UX Design:
+***
 
-[Project Workflow](https://github.com/snehabedadhala/GDPTeam01/files/9536294/Project.Workflow.pdf)
+### Task 3: Interface Implementation<br>
+**Tech Stack**<br>
+**Front End:** HTML, CSS, Java Script<br>
+**Back END:** C#<br>
+**Database:** Microsoft SQL<br>
 
 
-Prototype of Database Schema
 
-![ERDiagram](https://user-images.githubusercontent.com/98125585/189374933-a0e043fc-af23-4bba-8636-6fbfc6da8b43.jpeg)
+
+
+
+
+
+
+
 
 
 
