@@ -1,26 +1,27 @@
+
 # Table Of Contents
-**1. Introduction** <br>
+[1. Introduction](#1-Introduction) <br>
 
-**2. Project Scope** <br>
+[2. Project Scope](#2-Project-Scope) <br>
 
-**3. Project Objective** <br>
+[3. Project Objective](#3-Project-Objective) <br>
 
-**4. Project Structure and Flow**<br>
-* Phase I<br>
-* Phase II<br>
+[4. Project Structure and Flow](#4-Project-Structure-and-Flow) <br>
+ * [Phase I](#Phase-I)
+ * [Phase II](#Phase-II)
 
-**5. Project Deliverables**<br>
-* Task 1: Design Architecture<br>
-* Task 2: Stakeholder Input<br>
-* Task 3: Interface Implementation<br>
-* Task 4: Interface Testing<br>
-* Task 5: Final project Delivery<br>
+[5. Project Deliverables](#5-Project-Deliverables)<br>
+* [Task 1: Design Architecture](#Task-1-Design-Architecture)
+* [Task 2: Stakeholder Input](#Task-2-Stakeholder-Input)
+* [Task 3: Interface Implementation](#Task3-Interface-Implementation)
+* [Task 4: Interface Testing](#Task4-Inteface-Testing)
+* [Task 5: Final project Delivery](#Task5-Final-Project-Deliverables)
 
-**6. Conclusion**
+[6. Conclusion](#6-Conclusion)
 
 ***
 
-**1. Introduction**
+### 1. Introduction
 
 Bearcat Commute is a web application where students sponsor or request a ride through the app. Both driver and rider register to the application. Once they login, they will select their roles and update all their details to start the ride. If selected as rider, Request Ride UI is displayed
 List of available rides are displayed. Rider can select the appropriate one. Rider can submit a request by clicking 'Request Ride' button.
@@ -28,25 +29,25 @@ If selected as driver, Driver can enter the details of his route and submit the 
 Driver can either accept or reject the request. If driver accepts the request, alert is sent out to rider. If driver rejects the request, alert is sent out to rider. Driver and Rider meets the next morning at pick up spot and drives to work/school.
 
 ***
-**2. Project Scope**<br>
+### 2. Project Scope 
 The scope of the project is works specific for the university town premises to help the students to have planned and safe commute. 
 
 ***
-**3. Project Objective**<br>
+### 3. Project Objective
 The objective of the project is to present a web based application which provides a communication platform between driver and rider. Car driver will be able to post a notice announcing that (s)he has been traveling between some particular locations to search a travel-mate which would help the passengers to get ride in hard time.
 
 ***
 
-**4. Project Structure and Flow**<br>
-* Phase I<br>
+### 4. Project Structure and Flow
+#### Phase I<br>
 [Project Workflow](https://github.com/snehabedadhala/GDPTeam01/files/9536294/Project.Workflow.pdf)
 
-* Phase I<br>
+#### Phase I<br>
 [Project Workflow.pdf](https://github.com/snehabedadhala/GDPTeam01/files/9630226/Project.Workflow.2.pdf)
 
 ***
-**5. Project Deliverables**<br>
-### Task 1: Design Architecture<br>
+### 5. Project Deliverables <br>
+### Task 1: Design Architecture <br>
 Prototype of Database Schema
 ![ERDiagram](https://user-images.githubusercontent.com/98125585/189374933-a0e043fc-af23-4bba-8636-6fbfc6da8b43.jpeg)
 
