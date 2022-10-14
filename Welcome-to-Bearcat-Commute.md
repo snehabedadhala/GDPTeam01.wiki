@@ -48,8 +48,8 @@ The objective of the project is to present a web based application which provide
 ***
 ### 5. Project Deliverables <br>
 ### Task 1: Design Architecture <br>
-Prototype of Database Schema
-![ERDiagram](https://user-images.githubusercontent.com/98125585/189374933-a0e043fc-af23-4bba-8636-6fbfc6da8b43.jpeg)
+Prototype of Database Schema <br>
+[ERDiagram](https://user-images.githubusercontent.com/98125585/189374933-a0e043fc-af23-4bba-8636-6fbfc6da8b43.jpeg)
 
 Prototype of UI/UX Design:<br>
 [Project Workflow](https://github.com/snehabedadhala/GDPTeam01/files/9536294/Project.Workflow.pdf)
