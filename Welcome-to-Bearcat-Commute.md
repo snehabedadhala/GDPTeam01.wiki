@@ -86,6 +86,21 @@ Action items:
 2.	Connection between rider and driver pages i.e., communication between driver and rider.
 3.	Update the wiki page.
 
+### 09/23/2022<br>
+Developed Driver registration page and records are being created in the database. Professor suggested action item: how rider and driver communicating? Explained we have a clear picture on this and will work on once the registration pages are done. Professor suggested to create a dummy account and dummy records and request the rides. Asked to create fake records and focus on communication. Explained we need to create the rider registration page and work later on creating the communication. Explained that we need to write the code for the clear function. Presented connection from database to the driver connection page. SID is roadblock. Explained connection made between the front end and back end.
+
+Action item 1: Develop Driver broadcast page (future rides schedule at what time available)
+Action item 2: Develop Rider broadcast page (how passenger reaches the driver and rider should know who is available on future ride time. Send a request to driver).
+Action item 3: Back4app for centralized database and can be used for testing database.
+Action item 4: Need table of contents on wiki and project
+
+### 10/10/2022<br>
+Developed Driver entry page and schedule page for driver. The driver entry page must be registered by the driver by filling in all the fields like the number of seats available, and route details. All the registered rides are displayed on the scheduled pages in a grid format. We have an issue populating data in the schedule page grid. Professor asked to resolve the issue of displaying the details of the ride.
+Professor asked to work on the next action items 
+•	Fixing the Scheduled rides pages by displaying the driver rides
+•	Work on Rider Broadcast features 
+•	Research on Back4app to implement it
+
 ***
 
 ### Task 3: Interface Implementation<br>
