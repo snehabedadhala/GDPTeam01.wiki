@@ -21,6 +21,8 @@
 * [09/23/2022](#09232022)<br>
 * [10/10/2022](#10102022)<br>
 * [10/24/2022](#10242022)<br>
+* [10/31/2022](#10312022)<br>
+* [11/14/2022](#11142022)<br>
 
 
 [7. Tech Stack](#7-Tech-Stack)
@@ -117,6 +119,21 @@ Next action items:
 2) Need to see more screens.
 3) Work on UI validations.
 
+### 10/31/2022<br>
+
+Professor advised us to check for azure and google cloud for a centralized database, and check for Heroku. The team replied that once after developing the app, will look to buy a server. We explained that we are using a licensed version might be a problem further. The professor asked to check subscription hosting. We need to check to upgrade the .net framework from version 3.5. Asked to check the solution to change the framework version. We explained the UI validation on the ride page about the seat’s availability. The driver is having a screen where the no. of rides booked where can accept and decline.
+Next action items:
+ 1) Need an update on the centralized database.
+2) Need to see more screens.
+3) Work on UI validations.
+
+### 11/14/2022<br>
+
+Once the driver rejected the ride, it's not reflected on the rider’s end. create the validations on every screen. Need to create the sessions to track the user login details.
+After the workshop, we work on data changes when we click on the pop-up. Able to store, before there was an issue. Update about the action items. Discussion about the action items. We explained we need to research MySQL to connect the project with RDS by free tier. Explained that we need to check with a subscription. What are the tasks we work on:
+1)	Menu modules: For each screen need to maintain an ID
+2)	Write code on the MySQL server.
+3)	screens for tracking the rejected ride. The rider going to have more two screens what are the rides he booked and went through it
 
 ***
 
