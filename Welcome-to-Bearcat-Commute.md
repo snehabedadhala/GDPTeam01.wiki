@@ -23,6 +23,7 @@
 * [10/24/2022](#10242022)<br>
 * [10/31/2022](#10312022)<br>
 * [11/14/2022](#11142022)<br>
+* [01/22/2023](#01222023)<br>
 
 
 [7. Tech Stack](#7-Tech-Stack)
@@ -38,7 +39,8 @@
 Bearcat Commute is a web application where students sponsor or request a ride through the app. Both driver and rider register to the application. Once they login, they will select their roles and update all their details to start the ride. If selected as rider, Request Ride UI is displayed
 List of available rides are displayed. Rider can select the appropriate one. Rider can submit a request by clicking 'Request Ride' button.
 If selected as driver, Driver can enter the details of his route and submit the ride offer. Driver will receive an alert when rider submits a request.
-Driver can either accept or reject the request. If driver accepts the request, alert is sent out to rider. If driver rejects the request, alert is sent out to rider. Driver and Rider meets the next morning at pick up spot and drives to work/school.
+Driver can either accept or reject the request. If driver accepts the request, alert is sent out to rider. If driver rejects the request, alert is sent out to rider. Driver and Rider meets the next morning at pick up spot and drives to work/school.<br>
+We have implemented MVC .NET core in GDP2 which was previously ASP.NET architecture in GDP1. We have added views, models, and controllers to the project in visual studio and migrated completely.
 
 ***
 ### 2. Project Scope 
@@ -134,6 +136,10 @@ After the workshop, we work on data changes when we click on the pop-up. Able to
 1)	Menu modules: For each screen need to maintain an ID
 2)	Write code on the MySQL server.
 3)	screens for tracking the rejected ride. The rider going to have more two screens what are the rides he booked and went through it
+
+
+### 01/22/2023<br>
+We are working on migrating from asp.net to core.net. Apart from migration we are working on validating email addresses, sending email notifications, and integrating google maps. implementing the report screen of rider and driver for a month. From last what is progress? we have migrated the login page. How many new screens? 3 to 4 screens. What  is the cloud service? previously we used was, after migration, we will integrate MySQL as database.
 
 ***
 
